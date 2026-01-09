@@ -1,0 +1,11 @@
+{
+  "domain": "truenas",
+  "name": "TrueNAS Scale",
+  "codeowners": ["@zenzmatz"],
+  "config_flow": true,
+  "documentation": "https://github.com/zenzmatz/homeassistant-truenas",
+  "issue_tracker": "https://github.com/zenzmatz/homeassistant-truenas/issues",
+  "iot_class": "local_polling",
+  "requirements": ["aiohttp>=3.9.0"],
+  "version": "1.0.0"
+}

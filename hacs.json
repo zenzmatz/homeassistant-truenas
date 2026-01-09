@@ -1,0 +1,5 @@
+{
+  "name": "TrueNAS Scale",
+  "render_readme": true,
+  "domains": ["sensor"]
+}
